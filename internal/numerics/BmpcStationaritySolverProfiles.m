@@ -1,0 +1,13 @@
+function profile = BmpcStationaritySolverProfiles()
+    %BMPcSTATIONARITYSOLVERPROFILES Numerical defaults for the reduced QP/SQP.
+    % Default tolerances of the physical stationarity-reduced law are independent
+    % of the plant name, physical state dimension, and experiment settings.
+    % Explicit request.solverOptions fields override only the matching defaults.
+    profile = struct();
+    profile.Solver = struct('OptimalityTolerance', 1e-6, ...
+        'ConstraintTolerance', 1e-6, 'StepTolerance', 1e-8, ...
+        'MaxIterations', 2000, 'Verbose', false);
+    profile.StabilitySolver = struct('OptimalityTolerance', 1e-9, ...
+        'ConstraintTolerance', 1e-9, 'StepTolerance', 1e-10, ...
+        'MaxIterations', 5000, 'Verbose', false);
+end
