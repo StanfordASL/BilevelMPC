@@ -1,0 +1,3 @@
+# Keep text files in LF format for reproducible source checksums.
+* text=auto eol=lf
+*.mat binary
