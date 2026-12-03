@@ -1,0 +1,24 @@
+# MATLAB build products and generated experiment outputs
+results/
+*.mex*
+*.obj
+*.o
+*.pdb
+*.dll
+*.exe
+*.asv
+*.m~
+*.fig
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Keep the supplied Quadrotor blocking design; ignore other generated MAT files.
+*.mat
+!/data/quadrotor_mb_cache.mat
